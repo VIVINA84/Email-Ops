@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailOps - Analytics</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .metric-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 10px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .insight-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #28a745;
+        }
+        .chart-container {
+            height: 300px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-envelope me-2"></i>EmailOps
+            </a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="/">Dashboard</a>
+                <a class="nav-link" href="/campaigns">Campaigns</a>
+                <a class="nav-link active" href="/analytics">Analytics</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <h2 class="mb-4">
+            <i class="fas fa-chart-line me-2"></i>SendGrid Analytics Dashboard
+        </h2>
+
+        <div class="alert alert-info">
+            <i class="fas fa-info-circle me-2"></i>
+            Showing email performance metrics for the last 7 days
+        </div>
+
+        <div class="mb-3">
+            <button id="downloadCsvBtn" class="btn btn-primary">
+                <i class="fas fa-download me-2"></i>Download CSV Report
+            </button>
+        </div>
+
+        <div class="row" id="metricsContainer">
+            <!-- Metrics will be loaded here -->
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-chart-bar me-2"></i>Email Performance Trends</h5>
+                    </div>
+                    <div class="card-body">
+                        <canvas id="performanceChart" width="400" height="200"></canvas>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-lightbulb me-2"></i>Key Insights</h5>
+                    </div>
+                    <div class="card-body" id="insightsContainer">
+                        <!-- Insights will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fas fa-tools me-2"></i>Recommendations</h5>
+            </div>
+            <div class="card-body" id="recommendationsContainer">
+                <!-- Recommendations will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let analyticsData = null;
+
+        async function loadAnalytics() {
+            try {
+                const response = await fetch('/api/sendgrid/stats');
+                const data = await response.json();
+
+                if (data.stats && data.stats.length > 0) {
+                    // Process the stats data
+                    const processedData = processSendGridStats(data.stats);
+                    analyticsData = processedData;
+
+                    displayMetrics(processedData);
+                    displayChart(processedData);
+                    displayInsights(processedData);
+                } else {
+                    // Fallback to mock data if no real data
+                    const mockData = {
+                        metrics: {
+                            totals: {
+                                requests: 1250,
+                                delivered: 1180,
+                                unique_opens: 340,
+                                unique_clicks: 85,
+                                bounces: 45,
+                                spam_reports: 2
+                            },
+                            rates: {
+                                delivery_rate: 94.4,
+                                open_rate: 28.8,
+                                click_rate: 7.2,
+                                bounce_rate: 3.6,
+                                spam_rate: 0.2
+                            }
+                        },
+                        insights: [
+                            "Your open rate of 28.8% is above industry average",
+                            "Click rate could be improved with stronger CTAs",
+                            "Bounce rate is within acceptable range"
+                        ],
+                        recommendations: [
+                            "Test different subject lines to improve open rates",
+                            "Consider sending times optimization",
+                            "Review email content for better engagement"
+                        ]
+                    };
+
+                    analyticsData = mockData;
+                    displayMetrics(mockData);
+                    displayChart(mockData);
+                    displayInsights(mockData);
+                }
+            } catch (error) {
+                console.error('Error loading analytics:', error);
+                document.getElementById('metricsContainer').innerHTML =
+                    '<div class="alert alert-warning">Unable to load analytics data. Check SendGrid API configuration.</div>';
+            }
+        }
+
+        function processSendGridStats(stats) {
+            // Aggregate totals from daily stats
+            const totals = {
+                requests: stats.reduce((sum, day) => sum + day.requests, 0),
+                delivered: stats.reduce((sum, day) => sum + day.delivered, 0),
+                unique_opens: stats.reduce((sum, day) => sum + day.unique_opens, 0),
+                unique_clicks: stats.reduce((sum, day) => sum + day.unique_clicks, 0),
+                bounces: stats.reduce((sum, day) => sum + day.bounces, 0),
+                spam_reports: stats.reduce((sum, day) => sum + day.spam_reports, 0)
+            };
+
+            // Calculate rates
+            const rates = {};
+            if (totals.requests > 0) {
+                rates.delivery_rate = ((totals.delivered / totals.requests) * 100).toFixed(1);
+                rates.bounce_rate = ((totals.bounces / totals.requests) * 100).toFixed(1);
+                rates.spam_rate = ((totals.spam_reports / totals.requests) * 100).toFixed(1);
+            }
+
+            if (totals.delivered > 0) {
+                rates.open_rate = ((totals.unique_opens / totals.delivered) * 100).toFixed(1);
+                rates.click_rate = ((totals.unique_clicks / totals.delivered) * 100).toFixed(1);
+            }
+
+            // Generate insights and recommendations
+            const insights = [];
+            const recommendations = [];
+
+            if (rates.delivery_rate >= 95) {
+                insights.push("Excellent delivery rate - your sender reputation is strong");
+            } else if (rates.delivery_rate >= 90) {
+                insights.push("Good delivery rate - performing above industry average");
+            } else {
+                insights.push("Delivery rate could be improved - check sender reputation");
+                recommendations.push("Review sender authentication (SPF/DKIM/DMARC)");
+            }
+
+            if (rates.open_rate >= 25) {
+                insights.push("High open rate - subject lines are effective");
+            } else {
+                insights.push("Open rate could be improved with better subject lines");
+                recommendations.push("A/B test different subject lines");
+            }
+
+            if (rates.click_rate >= 3) {
+                insights.push("Strong click rate - content is engaging");
+            } else {
+                insights.push("Click rate could be improved with better CTAs");
+                recommendations.push("Review call-to-action placement and messaging");
+            }
+
+            return {
+                metrics: { totals, rates },
+                insights,
+                recommendations
+            };
+        }
+
+        function displayMetrics(data) {
+            const metrics = data.metrics;
+            const html = `
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.requests.toLocaleString()}</h3>
+                                <small>Emails Sent</small>
+                            </div>
+                            <i class="fas fa-paper-plane fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.delivered.toLocaleString()}</h3>
+                                <small>Delivered (${metrics.rates.delivery_rate}%)</small>
+                            </div>
+                            <i class="fas fa-check-circle fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.unique_opens.toLocaleString()}</h3>
+                                <small>Opens (${metrics.rates.open_rate}%)</small>
+                            </div>
+                            <i class="fas fa-envelope-open fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.unique_clicks.toLocaleString()}</h3>
+                                <small>Clicks (${metrics.rates.click_rate}%)</small>
+                            </div>
+                            <i class="fas fa-mouse-pointer fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.bounces.toLocaleString()}</h3>
+                                <small>Bounces (${metrics.rates.bounce_rate}%)</small>
+                            </div>
+                            <i class="fas fa-exclamation-triangle fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h3>${metrics.totals.spam_reports.toLocaleString()}</h3>
+                                <small>Spam Reports (${metrics.rates.spam_rate}%)</small>
+                            </div>
+                            <i class="fas fa-ban fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.getElementById('metricsContainer').innerHTML = html;
+        }
+
+        function displayChart(data) {
+            const ctx = document.getElementById('performanceChart').getContext('2d');
+            const metrics = data.metrics.totals;
+
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Sent', 'Delivered', 'Opens', 'Clicks', 'Bounces', 'Spam Reports'],
+                    datasets: [{
+                        label: 'Email Metrics',
+                        data: [
+                            metrics.requests,
+                            metrics.delivered,
+                            metrics.unique_opens,
+                            metrics.unique_clicks,
+                            metrics.bounces,
+                            metrics.spam_reports
+                        ],
+                        backgroundColor: [
+                            '#007bff',
+                            '#28a745',
+                            '#ffc107',
+                            '#dc3545',
+                            '#6c757d',
+                            '#fd7e14'
+                        ],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    }
+                }
+            });
+        }
+
+        function displayInsights(data) {
+            const insightsHtml = data.insights.map(insight =>
+                `<div class="insight-card">
+                    <i class="fas fa-lightbulb me-2 text-warning"></i>${insight}
+                </div>`
+            ).join('');
+
+            document.getElementById('insightsContainer').innerHTML = insightsHtml;
+
+            const recommendationsHtml = data.recommendations.map(rec =>
+                `<div class="alert alert-info">
+                    <i class="fas fa-tools me-2"></i>${rec}
+                </div>`
+            ).join('');
+
+            document.getElementById('recommendationsContainer').innerHTML = recommendationsHtml;
+        }
+
+        function downloadCSV() {
+            if (!analyticsData) {
+                alert('No data available for download');
+                return;
+            }
+
+            const csvContent = generateCSV(analyticsData);
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement('a');
+
+            if (link.download !== undefined) {
+                const url = URL.createObjectURL(blob);
+                link.setAttribute('href', url);
+                link.setAttribute('download', `sendgrid_analytics_${new Date().toISOString().split('T')[0]}.csv`);
+                link.style.visibility = 'hidden';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+        }
+
+        function generateCSV(data) {
+            const headers = ['Metric', 'Value'];
+            const rows = [
+                ['Date Range', 'Last 7 days'],
+                ['Emails Sent', data.metrics.totals.requests],
+                ['Delivered', data.metrics.totals.delivered],
+                ['Delivery Rate', data.metrics.rates.delivery_rate + '%'],
+                ['Unique Opens', data.metrics.totals.unique_opens],
+                ['Open Rate', data.metrics.rates.open_rate + '%'],
+                ['Unique Clicks', data.metrics.totals.unique_clicks],
+                ['Click Rate', data.metrics.rates.click_rate + '%'],
+                ['Bounces', data.metrics.totals.bounces],
+                ['Bounce Rate', data.metrics.rates.bounce_rate + '%'],
+                ['Spam Reports', data.metrics.totals.spam_reports],
+                ['Spam Rate', data.metrics.rates.spam_rate + '%']
+            ];
+
+            const csvRows = [headers.join(',')];
+            rows.forEach(row => {
+                csvRows.push(row.join(','));
+            });
+
+            return csvRows.join('\n');
+        }
+
+        // Event listeners
+        document.getElementById('downloadCsvBtn').addEventListener('click', downloadCSV);
+
+        // Load analytics on page load
+        loadAnalytics();
+    </script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+user_id,email,first_name,city,country,last_open_date,last_purchase_date,engagement_score,lifetime_value,preferred_language,subscription_status,source,signup_date,tags,last_product
+U001,vvnamuth@gmail.com,Denise,Cassandraton,Saint Lucia,1/30/2025,5/28/2024,51,477.82,fr,Active,Referral,5/2/2024,Dormant,RAM Module
+U002,vivina864@gmail.com,William,Lake Mark,Seychelles,2/22/2025,11/19/2024,71,319.4,en,Active,Social,9/23/2024,Dormant,USB Cable
+U003,vivina@aixploratechnologies.com,Amanda,Carlsonmouth,Marshall Islands,5/17/2025,10/29/2024,82,94.99,fr,Inactive,Social,10/16/2024,"NewUser,DiscountLover,Regular",SSD Drive
+U004,rishabh124@gmail.com,Dr.,East Natalieland,Belize,9/26/2025,2/20/2025,74,439.78,hi,Cancelled,Social,11/16/2024,Inactive,Bluetooth Speaker
+U005,anupamgautham2000@gmail.com,William,New Johnfort,Croatia,10/20/2025,7/31/2025,99,114.29,es,Cancelled,Website,3/24/2024,"Dormant,NewUser",RAM Module
+U006,rishabh@sashai.com,Sonya,Port Sandra,Kenya,5/17/2025,9/14/2024,2,59.26,de,Cancelled,App,6/12/2024,"DiscountLover,Inactive",Monitor
+U007,aaqil@sashai.com,Yvonne,Port Jacobland,Peru,6/21/2025,12/12/2024,1,374.9,fr,Active,Social,12/1/2024,"HighValue,Regular",USB Cable
+U008,srihari@sashai.com,Teresa,Cherylhaven,Algeria,4/30/2025,12/12/2024,29,145.55,en,Cancelled,Social,11/16/2024,"Regular,HighValue",Mouse Pad
+U009,joycearnold@yahoo.com,Brian,New Barry,Heard Island and McDonald Islands,11/2/2025,4/21/2025,63,496.5,fr,Cancelled,Website,2/10/2024,"Dormant,Inactive,Regular",External Hard Drive
+U010,vpham@gmail.com,Amanda,Walkermouth,Guernsey,2/4/2025,1/20/2025,32,186.91,de,Inactive,App,10/14/2024,"NewUser,Regular,HighValue",Router
+U011,cruzbarbara@yahoo.com,Seth,West Ryan,Yemen,6/17/2025,4/5/2025,21,53.18,es,Active,Referral,6/8/2024,"Dormant,Regular,NewUser",Router
+U012,steven73@hotmail.com,Matthew,West Zacharymouth,Bermuda,9/15/2025,1/13/2025,88,181.05,fr,Inactive,Website,11/24/2024,"Dormant,NewUser",External Hard Drive
+U013,gregoryrubio@hotmail.com,Courtney,Port Steven,Marshall Islands,10/24/2025,9/15/2024,58,229.94,de,Active,Referral,7/22/2024,"DiscountLover,Dormant,Regular",Tablet
+U014,jimmy55@hotmail.com,Steven,North Robert,Greenland,5/4/2025,5/1/2024,91,488.19,fr,Inactive,Website,2/25/2024,"Regular,Dormant",Power Bank
+U015,dramsey@gmail.com,Daniel,North Dawnberg,Tonga,10/20/2025,4/13/2025,14,255.23,de,Cancelled,Referral,7/13/2024,"HighValue,Dormant",Mouse Pad
+U016,davidcaldwell@hotmail.com,David,Port Loriport,Botswana,3/24/2025,9/28/2024,46,328.27,de,Active,Referral,6/18/2024,"Inactive,NewUser",USB Cable
+U017,xgarcia@hotmail.com,Laura,Christinaside,Singapore,2/19/2025,7/29/2024,54,492.45,hi,Cancelled,App,6/16/2024,"NewUser,Regular,Inactive",Motherboard
+U018,joshua94@hotmail.com,Roger,Petersbury,Portugal,1/28/2025,1/14/2025,2,436.97,de,Inactive,Social,12/12/2024,"Dormant,NewUser,Inactive",Mouse Pad
+U019,jamesrodgers@yahoo.com,John,Port Jamesbury,Guyana,6/19/2025,2/10/2025,6,126.74,es,Active,Social,12/22/2024,"Inactive,Regular",External Hard Drive
+U020,shortrichard@gmail.com,Michelle,Christopherbury,British Indian Ocean Territory (Chagos Archipelago),2/19/2025,1/18/2025,38,55.97,de,Active,Website,9/7/2024,NewUser,USB Cable
+U021,mhayes@yahoo.com,Richard,Jonesbury,Uzbekistan,8/17/2025,3/18/2025,88,484.53,hi,Cancelled,Social,3/25/2024,"Inactive,DiscountLover",Bluetooth Speaker
+U022,cassandra01@gmail.com,Mario,Barbaraburgh,Latvia,7/5/2025,6/22/2025,8,57.18,en,Inactive,Social,11/1/2024,"HighValue,Inactive",Tablet
+U023,sandovalamy@yahoo.com,Christopher,Wolfborough,Ethiopia,7/21/2025,1/12/2025,1,357.9,es,Active,Referral,7/8/2024,Inactive,Keyboard
+U024,william46@yahoo.com,Jessica,Port Chad,Sierra Leone,6/28/2025,9/19/2024,59,104.92,hi,Inactive,Social,3/29/2024,Dormant,Wireless Headphones
+U025,zthornton@yahoo.com,Richard,Hannaberg,Macao,9/23/2025,9/15/2025,7,65.47,de,Inactive,App,8/30/2024,Dormant,Keyboard
+U026,williamsonjimmy@hotmail.com,Shane,Port Cynthiaville,Kenya,8/30/2025,4/14/2025,77,225.98,fr,Inactive,Website,12/30/2024,Regular,Gaming Mouse
+U027,nolansteven@yahoo.com,Stephanie,Daniellechester,Portugal,5/23/2025,7/31/2024,49,348.14,es,Inactive,Referral,2/27/2024,"DiscountLover,NewUser",Keyboard
+U028,christinebyrd@hotmail.com,Eric,West Kristinaton,Mozambique,2/14/2025,9/20/2024,1,241.32,de,Inactive,Referral,9/5/2024,"Inactive,HighValue",Webcam
+U029,zcoffey@hotmail.com,Brandon,Richardsonview,Myanmar,1/5/2025,11/27/2024,53,296.02,de,Inactive,App,10/15/2024,"NewUser,Inactive",Keyboard
+U030,reidsteven@hotmail.com,Todd,Wendyville,Bhutan,2/15/2025,1/31/2025,53,64.09,es,Inactive,Website,5/29/2024,"Regular,NewUser,DiscountLover",Keyboard
+U031,amy50@yahoo.com,Brandy,Lake Jasontown,Australia,11/3/2025,9/7/2025,17,398.81,es,Active,Social,12/19/2024,Inactive,Motherboard
+U032,alexistyler@gmail.com,Cameron,Foxland,Lebanon,3/27/2025,3/2/2024,33,227.82,en,Cancelled,Website,1/6/2024,Inactive,Laptop Stand
+U033,oscar98@yahoo.com,Jose,South Shannon,Denmark,2/2/2025,12/10/2024,99,319.05,fr,Inactive,Social,8/8/2024,"NewUser,Dormant",Webcam
+U034,elizabeth65@hotmail.com,Jesse,Carolinestad,Bosnia and Herzegovina,10/23/2025,6/29/2024,47,196.94,en,Cancelled,App,6/3/2024,"DiscountLover,Dormant",Webcam
+U035,michael22@hotmail.com,Karen,Lake Alyssafurt,Italy,8/28/2025,8/11/2025,77,138.19,es,Cancelled,Social,1/26/2024,"Dormant,NewUser",Mouse Pad
+U036,rrodriguez@hotmail.com,Jacob,North Jamesborough,Seychelles,4/10/2025,9/9/2024,61,196.4,hi,Cancelled,App,7/11/2024,"HighValue,NewUser,Regular",SSD Drive
+U037,tberry@hotmail.com,Donna,Collierstad,Benin,1/7/2025,5/29/2024,79,386.29,hi,Inactive,Social,2/12/2024,HighValue,Smartphone Case
+U038,thompsonkendra@yahoo.com,David,Michellemouth,Canada,7/7/2025,3/18/2025,52,314.04,de,Active,Social,7/24/2024,NewUser,Wireless Headphones
+U039,colelisa@hotmail.com,Jeremy,Garciamouth,Rwanda,6/11/2025,5/29/2025,88,176.42,es,Inactive,Website,8/8/2024,Dormant,Power Bank
+U040,umitchell@hotmail.com,Carrie,West Kyle,Palau,2/18/2025,8/22/2024,40,183.32,fr,Active,Referral,8/7/2024,"DiscountLover,Inactive,Regular",Gaming Mouse
+U041,zoemoore@yahoo.com,Michael,Lake Matthewberg,Nepal,9/6/2025,6/2/2025,44,83.55,en,Inactive,Website,2/6/2024,"Inactive,NewUser",External Hard Drive
+U042,smurray@yahoo.com,Christopher,Port John,Norway,2/22/2025,7/24/2024,70,240.53,hi,Inactive,Social,6/1/2024,"NewUser,Inactive,Dormant",Bluetooth Speaker
+U043,florescory@hotmail.com,Justin,Hortonberg,Senegal,2/14/2025,11/18/2024,0,139.42,en,Active,App,10/15/2024,Regular,Microphone
+U044,david36@hotmail.com,Aaron,Lake Zacharybury,Saint Barthelemy,2/5/2025,1/13/2025,87,56.34,fr,Inactive,App,6/15/2024,Inactive,Gaming Mouse
+U045,ingramjill@yahoo.com,April,Pollardfort,Norfolk Island,4/20/2025,12/17/2024,80,370.1,de,Inactive,Website,5/8/2024,HighValue,Monitor
+U046,joshua56@yahoo.com,Amy,Holtstad,Uzbekistan,5/5/2025,4/30/2025,34,397.07,fr,Inactive,Social,11/22/2024,"Inactive,Dormant,HighValue",Mouse Pad
+U047,stephaniethomas@hotmail.com,Nicholas,Michaelshire,Antigua and Barbuda,2/10/2025,8/5/2024,4,466.84,de,Cancelled,Referral,6/8/2024,HighValue,Bluetooth Speaker
+U048,melissahayes@hotmail.com,Tiffany,Elizabethland,Mexico,8/9/2025,5/15/2025,40,461.73,en,Inactive,Social,2/2/2024,"DiscountLover,Dormant,Inactive",Smartwatch
+U049,ukey@yahoo.com,Samuel,Dawnmouth,Lao People's Democratic Republic,9/23/2025,11/1/2024,72,330.48,es,Active,Social,10/7/2024,Dormant,Mouse Pad
+U050,kingcynthia@hotmail.com,Ronald,New Shelly,Cape Verde,7/18/2025,9/16/2024,33,92.93,fr,Cancelled,Website,8/16/2024,Dormant,SSD Drive
+U051,scottwashington@gmail.com,Michelle,Theresaberg,Senegal,10/6/2025,8/29/2024,22,350.98,es,Cancelled,Social,2/22/2024,"NewUser,HighValue,Inactive",Monitor
+U052,landrywilliam@gmail.com,Brian,Mitchelltown,Tanzania,1/17/2025,9/10/2024,36,378.32,es,Cancelled,Social,5/8/2024,"Inactive,HighValue,Regular",Webcam
+U053,kari39@hotmail.com,Sonya,Stoneberg,New Caledonia,1/13/2025,9/30/2024,85,449.25,en,Inactive,Social,1/15/2024,"Regular,Inactive,HighValue",Keyboard
+U054,rhernandez@gmail.com,Lisa,Robertchester,Portugal,2/5/2025,12/13/2024,64,222.32,de,Inactive,App,12/12/2024,"Regular,Inactive,NewUser",Graphics Card
+U055,kellie37@yahoo.com,Patricia,Davidside,Hong Kong,10/29/2025,6/22/2025,46,370.96,en,Inactive,Website,7/23/2024,"Regular,Dormant,HighValue",RAM Module
+U056,johnsantiago@hotmail.com,Troy,Garciaberg,Albania,2/2/2025,7/6/2024,0,374.78,en,Inactive,Referral,3/25/2024,"HighValue,DiscountLover,NewUser",Motherboard
+U057,amandasharp@gmail.com,Taylor,Port Randyfort,Colombia,10/12/2025,6/15/2024,13,272.21,hi,Cancelled,Referral,3/4/2024,"DiscountLover,Regular,Dormant",Bluetooth Speaker
+U058,gwilcox@yahoo.com,Adam,Sharitown,Eritrea,3/1/2025,9/26/2024,8,369.8,hi,Active,App,9/1/2024,"Dormant,DiscountLover",Motherboard
+U059,madkins@yahoo.com,Paul,Port John,Saudi Arabia,6/2/2025,1/5/2025,89,61.44,es,Inactive,App,7/19/2024,"Dormant,NewUser",Router
+U060,dbryant@hotmail.com,Kelsey,Lake Jefferyland,Aruba,8/22/2025,2/18/2025,76,140.77,fr,Active,Social,10/21/2024,"Inactive,Regular,HighValue",SSD Drive
+U061,urice@gmail.com,Arthur,Patelbury,Egypt,11/13/2025,4/8/2025,95,336.38,hi,Inactive,Social,10/3/2024,"Inactive,Dormant",Wireless Headphones
+U062,karenparsons@gmail.com,Donald,Barbaramouth,Dominica,9/21/2025,5/3/2025,51,303.47,es,Cancelled,Website,4/15/2024,Inactive,Tablet
+U063,yhernandez@gmail.com,William,Port Steven,Azerbaijan,10/2/2025,11/8/2024,3,458.4,en,Inactive,Referral,6/21/2024,Regular,Gaming Mouse
+U064,burgesskaren@gmail.com,Mr.,Kimberlyfurt,Lao People's Democratic Republic,5/9/2025,11/8/2024,22,321.99,hi,Cancelled,Website,9/13/2024,Regular,Webcam
+U065,phudson@yahoo.com,Ian,Levyfort,Kuwait,4/20/2025,3/20/2025,14,390.0,de,Cancelled,Social,12/10/2024,Inactive,Graphics Card
+U066,mannalbert@hotmail.com,Heather,Hopkinstown,Albania,7/25/2025,6/18/2025,35,474.28,de,Active,Website,1/23/2024,"Dormant,NewUser,DiscountLover",Graphics Card
+U067,veronicaperez@hotmail.com,Joseph,North Richardfurt,Micronesia,11/17/2025,3/31/2025,70,180.39,hi,Cancelled,Social,1/30/2024,"NewUser,Dormant",Webcam
+U068,sarahedwards@gmail.com,Adam,West Franciscobury,Montenegro,8/19/2025,2/6/2025,85,446.21,fr,Inactive,Referral,10/1/2024,Inactive,Tablet
+U069,eringuerrero@gmail.com,Joshua,Ericberg,Saint Vincent and the Grenadines,3/21/2025,5/11/2024,41,413.65,es,Inactive,Referral,4/17/2024,"Regular,Dormant,DiscountLover",Graphics Card
+U070,carterpaul@gmail.com,Brian,Lake Oscar,Burundi,11/17/2025,11/17/2024,56,97.47,fr,Active,Website,7/23/2024,"HighValue,Regular",Router
+U071,vbrock@yahoo.com,Johnny,West Malik,Yemen,10/5/2025,9/26/2025,27,411.65,hi,Cancelled,Referral,10/24/2024,"HighValue,Regular,DiscountLover",External Hard Drive
+U072,fuenteslaura@yahoo.com,Cassandra,Lake Rodney,Honduras,4/8/2025,6/3/2024,43,237.43,hi,Active,Website,2/20/2024,Regular,Power Bank
+U073,vrasmussen@yahoo.com,Linda,South Neil,Kyrgyz Republic,3/13/2025,12/1/2024,61,292.7,fr,Cancelled,Referral,2/5/2024,HighValue,RAM Module
+U074,bradley10@yahoo.com,Allison,New Greg,Cayman Islands,2/23/2025,2/20/2025,91,210.33,es,Cancelled,Social,9/4/2024,"DiscountLover,Dormant,Regular",Wireless Headphones
+U075,stephenbaker@yahoo.com,Tyler,West Michaelmouth,Niger,7/12/2025,3/7/2025,61,99.52,en,Active,Referral,8/21/2024,"HighValue,DiscountLover",Router
+U076,angelaburns@gmail.com,Michele,South Derrickfurt,Monaco,7/20/2025,6/15/2025,26,242.2,de,Inactive,Website,11/3/2024,"Inactive,HighValue",Graphics Card
+U077,kimberly58@gmail.com,John,West Nancy,Antigua and Barbuda,3/12/2025,10/4/2024,76,437.33,de,Inactive,App,6/10/2024,"Inactive,Regular,NewUser",Router
+U078,keith48@hotmail.com,Scott,West Michelleberg,Reunion,8/31/2025,10/6/2024,69,279.84,hi,Inactive,Referral,2/19/2024,Dormant,Mouse Pad
+U079,melissa86@gmail.com,Michelle,Matthewshire,Bulgaria,6/9/2025,1/8/2025,8,268.17,de,Active,Social,10/28/2024,"Dormant,NewUser",Smartwatch
+U080,john52@gmail.com,Steven,Lake Codyborough,Lesotho,8/14/2025,8/11/2024,96,103.94,hi,Cancelled,Referral,4/21/2024,"DiscountLover,Regular,HighValue",Monitor
+U081,caseyelliott@hotmail.com,Courtney,South Christina,Kenya,8/22/2025,3/11/2025,43,159.86,en,Cancelled,Social,6/9/2024,"HighValue,NewUser",Motherboard
+U082,juliephillips@gmail.com,Ashlee,South Danielle,Barbados,3/19/2025,12/14/2024,58,195.44,es,Cancelled,App,10/16/2024,Dormant,USB Cable
+U083,joshuacollins@hotmail.com,Taylor,West Hollybury,Azerbaijan,2/20/2025,1/9/2025,95,301.15,fr,Cancelled,App,12/21/2024,"Inactive,HighValue",Gaming Mouse
+U084,lindsay48@gmail.com,Jessica,Brianshire,Chad,7/22/2025,4/5/2025,51,213.63,hi,Active,App,12/21/2024,"Regular,Inactive,HighValue",Keyboard
+U085,robertcortez@yahoo.com,Raymond,East Jeffreyhaven,Aruba,2/8/2025,12/5/2024,57,483.1,en,Inactive,Referral,7/27/2024,"Dormant,Regular,NewUser",Microphone
+U086,adamortiz@gmail.com,John,Aaronfurt,Thailand,8/12/2025,8/23/2024,38,273.76,hi,Inactive,Website,8/20/2024,"HighValue,Inactive",Wireless Headphones
+U087,grahamtamara@gmail.com,Joseph,Louisview,Djibouti,10/27/2025,3/25/2025,100,178.18,fr,Cancelled,Social,11/6/2024,"Dormant,NewUser",Motherboard
+U088,tanyafoster@gmail.com,Brandy,Bondside,San Marino,11/16/2025,4/22/2024,80,170.05,de,Inactive,Referral,4/4/2024,"NewUser,DiscountLover",Monitor
+U089,gonzalezdebbie@gmail.com,Ashley,Williamsshire,Jersey,9/19/2025,12/13/2024,1,276.21,es,Active,Website,11/5/2024,"NewUser,DiscountLover,Dormant",Webcam
+U090,zgonzalez@hotmail.com,James,Caseystad,Lesotho,6/25/2025,12/31/2024,53,64.87,hi,Active,App,12/28/2024,"Dormant,DiscountLover,Inactive",Router
+U091,savannah22@gmail.com,Keith,Lake Jackieshire,Mongolia,8/14/2025,7/19/2025,95,458.72,en,Inactive,Website,10/21/2024,"Regular,Dormant,HighValue",Power Bank
+U092,brian29@hotmail.com,Chelsea,West Janetfurt,Namibia,10/1/2025,8/12/2025,18,356.32,fr,Active,App,10/9/2024,Dormant,Router
+U093,gregorysmith@hotmail.com,Erica,East Carriebury,Northern Mariana Islands,11/18/2025,10/30/2025,52,270.25,fr,Active,Website,5/22/2024,"HighValue,Inactive,Regular",Webcam
+U094,cruzjessica@gmail.com,Brenda,Port Timothyshire,Pakistan,5/3/2025,12/13/2024,31,298.8,fr,Cancelled,Referral,6/28/2024,NewUser,USB Cable
+U095,gmoore@yahoo.com,Angela,Donnaport,Dominica,8/14/2025,3/21/2025,67,86.38,es,Inactive,Referral,3/10/2024,"Dormant,NewUser",Keyboard
+U096,nicole52@yahoo.com,Laura,East Karenville,Belize,3/27/2025,2/7/2025,55,156.94,fr,Active,Referral,6/9/2024,"Inactive,HighValue,Regular",Bluetooth Speaker
+U097,teresastokes@gmail.com,Jason,Port Brooke,Ghana,8/9/2025,5/20/2024,37,215.5,fr,Inactive,Social,1/29/2024,"HighValue,Inactive",Keyboard
+U098,rjohnson@yahoo.com,Kristie,Hannahton,Samoa,8/13/2025,8/24/2024,97,335.09,es,Cancelled,Referral,8/10/2024,"Inactive,Regular,HighValue",Power Bank
+U099,scottmcintyre@yahoo.com,Steven,North Larry,Madagascar,10/8/2025,8/2/2025,10,417.39,es,Inactive,Social,10/4/2024,Dormant,Gaming Mouse
+U100,nathanwheeler@gmail.com,Samuel,Kaitlynland,Finland,6/28/2025,10/27/2024,15,425.89,fr,Inactive,Referral,6/22/2024,"HighValue,DiscountLover,NewUser",Monitor
+U101,rodney65@yahoo.com,Carla,Silvatown,Malawi,8/7/2025,5/26/2025,58,133.93,hi,Cancelled,Social,6/19/2024,"NewUser,HighValue,Inactive",USB Cable
+U102,cprice@hotmail.com,Kirk,Lake Amanda,Slovenia,3/3/2025,1/2/2025,92,436.26,fr,Active,Website,7/27/2024,"Regular,HighValue",Motherboard
+U103,jorge47@gmail.com,Michael,South Pamelahaven,British Indian Ocean Territory (Chagos Archipelago),7/8/2025,6/24/2025,58,149.11,de,Active,Referral,11/12/2024,"NewUser,Inactive,Regular",Wireless Headphones
+U104,christinaschultz@yahoo.com,Jason,Stephaniemouth,Saudi Arabia,1/2/2025,10/4/2024,89,280.44,de,Inactive,Social,6/23/2024,"NewUser,DiscountLover,Regular",Monitor
+U105,karen26@gmail.com,April,North Michael,Pakistan,2/12/2025,1/4/2025,18,206.9,en,Cancelled,Website,9/22/2024,Dormant,SSD Drive
+U106,qstanley@hotmail.com,Margaret,New Jenniferville,Finland,2/14/2025,1/12/2025,70,128.46,es,Inactive,Website,8/9/2024,Dormant,External Hard Drive
+U107,conwaydawn@yahoo.com,Kathleen,Port Benjamin,French Guiana,5/30/2025,5/28/2024,32,228.91,es,Cancelled,App,4/18/2024,"Inactive,DiscountLover",USB Cable
+U108,rrivers@yahoo.com,Erik,North David,Saint Kitts and Nevis,5/17/2025,4/9/2025,38,471.53,hi,Inactive,Referral,6/23/2024,NewUser,Laptop Stand
+U109,tiffanysantiago@yahoo.com,Sarah,South Michael,Philippines,7/19/2025,1/21/2025,0,354.06,de,Inactive,Website,9/8/2024,Dormant,Gaming Mouse
+U110,csolis@gmail.com,Ronald,North Richardton,Moldova,2/8/2025,10/9/2024,56,101.06,de,Active,App,6/12/2024,"DiscountLover,Dormant,Inactive",Laptop Stand
+U111,amy51@gmail.com,Rebecca,Rodriguezborough,Comoros,9/23/2025,5/29/2025,22,293.65,de,Cancelled,Social,6/28/2024,NewUser,Webcam
+U112,heatherthompson@gmail.com,Jenna,Barnesbury,Falkland Islands (Malvinas),7/15/2025,12/8/2024,41,166.07,hi,Active,Website,8/27/2024,"Inactive,DiscountLover,Dormant",Tablet
+U113,icraig@yahoo.com,Dr.,Thomaston,Cook Islands,1/5/2025,6/25/2024,15,417.75,en,Cancelled,Social,6/3/2024,DiscountLover,Mouse Pad
+U114,housepaul@hotmail.com,Christopher,Greerstad,Saudi Arabia,1/5/2025,8/31/2024,59,167.37,fr,Cancelled,Social,7/20/2024,"Regular,NewUser,Inactive",Microphone
+U115,david94@gmail.com,Tracey,Candiceport,Liechtenstein,2/20/2025,10/10/2024,0,91.9,fr,Cancelled,App,9/16/2024,"Inactive,Regular",Mouse Pad
+U116,patrick16@yahoo.com,Michael,Williehaven,Kiribati,10/22/2025,7/14/2025,11,301.23,fr,Cancelled,Referral,4/13/2024,"NewUser,Dormant",Webcam
+U117,michellecoleman@gmail.com,Steven,Lucasland,San Marino,10/11/2025,7/13/2025,31,334.9,en,Inactive,Referral,10/29/2024,HighValue,Laptop Stand
+U118,haynescharles@hotmail.com,Michelle,Jamestown,Lebanon,4/8/2025,10/29/2024,8,175.49,en,Cancelled,App,10/14/2024,"Dormant,HighValue",USB Cable
+U119,eugenewalker@yahoo.com,Brandy,Newmanland,French Guiana,9/16/2025,6/25/2025,18,376.68,es,Inactive,Referral,3/7/2024,"NewUser,HighValue,DiscountLover",USB Cable
+U120,john36@yahoo.com,Christina,Griffinport,Libyan Arab Jamahiriya,8/25/2025,6/18/2025,2,435.35,en,Inactive,App,2/19/2024,"Inactive,Dormant,NewUser",Monitor
+U121,amy87@hotmail.com,Lisa,Dennishaven,Malawi,3/14/2025,1/3/2025,53,400.94,fr,Active,Referral,5/13/2024,"Regular,NewUser,Dormant",Smartphone Case
+U122,paul70@gmail.com,Kathryn,Maryview,Mozambique,8/16/2025,12/31/2024,23,432.92,de,Active,App,4/28/2024,"HighValue,NewUser",Smartwatch
+U123,emartin@hotmail.com,Jamie,Lake Jerrymouth,Saint Helena,3/2/2025,7/22/2024,71,403.4,de,Inactive,Referral,3/18/2024,"DiscountLover,NewUser,Inactive",Bluetooth Speaker
+U124,johnsjessica@yahoo.com,Karen,Jacksonchester,Netherlands Antilles,7/15/2025,11/2/2024,83,311.31,es,Inactive,App,3/20/2024,"Dormant,Inactive",Gaming Mouse
+U125,richamanda@gmail.com,Samantha,Port Erikachester,Mali,10/19/2025,4/9/2025,88,348.58,de,Active,App,8/28/2024,NewUser,Power Bank
+U126,lanedavid@gmail.com,Andrew,East Ronaldshire,El Salvador,9/17/2025,10/26/2024,92,177.76,fr,Active,Website,3/15/2024,"Inactive,NewUser",Power Bank
+U127,zhartman@hotmail.com,Jeff,Port Christopherberg,Latvia,1/17/2025,10/27/2024,81,268.53,en,Inactive,Referral,9/6/2024,Inactive,Smartphone Case
+U128,dianacantrell@gmail.com,Dennis,New Alexis,Romania,4/25/2025,12/27/2024,34,343.38,es,Cancelled,Website,10/11/2024,"HighValue,NewUser",Wireless Headphones
+U129,nancy94@hotmail.com,Krista,Susanmouth,Pitcairn Islands,6/6/2025,8/18/2024,40,129.17,de,Cancelled,Referral,5/17/2024,"Dormant,NewUser",Graphics Card
+U130,ian37@hotmail.com,Scott,Port John,Niger,10/9/2025,12/12/2024,67,156.76,es,Cancelled,Website,9/25/2024,"Regular,NewUser",Laptop Stand
+U131,imendoza@gmail.com,Brian,Lake Aprilmouth,Portugal,8/10/2025,8/8/2024,20,130.47,fr,Active,Social,5/23/2024,"Inactive,Dormant",RAM Module
+U132,shannon92@hotmail.com,Christine,Chaseborough,Cameroon,8/21/2025,6/23/2025,7,432.15,es,Active,App,10/24/2024,"NewUser,DiscountLover,HighValue",SSD Drive
+U133,jordan58@hotmail.com,Alexandra,New Barbara,Pakistan,1/7/2025,5/7/2024,16,188.63,hi,Cancelled,Website,4/4/2024,"DiscountLover,NewUser",USB Cable
+U134,catherine64@yahoo.com,Dominique,Gutierrezburgh,Timor-Leste,8/30/2025,4/25/2025,47,92.15,de,Cancelled,Referral,12/8/2024,HighValue,Gaming Mouse
+U135,davidroberson@gmail.com,Cynthia,Proctorside,Vietnam,10/23/2025,8/11/2025,85,169.34,hi,Cancelled,Referral,5/10/2024,"Dormant,NewUser",Router
+U136,mauriceharrison@gmail.com,Chad,Yatesbury,South Africa,9/2/2025,11/4/2024,29,487.85,hi,Inactive,Social,6/28/2024,"Regular,HighValue",Power Bank
+U137,daniel79@yahoo.com,Chelsea,New Andrewville,Finland,3/2/2025,8/18/2024,50,451.42,de,Cancelled,App,8/15/2024,"Regular,Inactive",Bluetooth Speaker
+U138,martinezkayla@gmail.com,Jeffrey,South Jill,Bhutan,3/21/2025,3/20/2025,26,245.48,es,Cancelled,App,12/21/2024,Dormant,Motherboard
+U139,novakbianca@hotmail.com,Melanie,South Christopher,Niger,4/30/2025,8/28/2024,20,276.19,de,Cancelled,Social,8/5/2024,"Dormant,Regular",Mouse Pad
+U140,jmann@yahoo.com,Zachary,Jessicaview,Trinidad and Tobago,7/3/2025,1/14/2025,27,351.02,fr,Active,App,6/27/2024,"NewUser,Inactive,HighValue",Smartphone Case
+U141,chloemorris@hotmail.com,Brittney,East Morgan,Cook Islands,8/1/2025,2/28/2024,96,137.86,es,Cancelled,App,2/5/2024,HighValue,Wireless Headphones
+U142,allison14@gmail.com,Annette,Lopezhaven,Palestinian Territory,2/1/2025,1/19/2025,60,274.64,de,Active,Social,12/16/2024,Inactive,USB Cable
+U143,robert65@hotmail.com,Theresa,Michaelmouth,Kiribati,5/2/2025,12/23/2024,3,60.94,en,Inactive,App,7/18/2024,"Regular,Inactive",Monitor
+U144,christopher69@gmail.com,Andrew,New Dawnton,Saint Martin,9/14/2025,11/21/2024,48,69.62,en,Active,Referral,9/21/2024,"Dormant,DiscountLover,NewUser",Power Bank
+U145,walterscrystal@gmail.com,Anthony,East Brent,Saint Martin,6/24/2025,4/3/2024,43,473.21,hi,Cancelled,Website,1/16/2024,Dormant,Monitor
+U146,johnadams@yahoo.com,Dr.,Diazborough,Gibraltar,1/29/2025,1/10/2025,92,175.8,es,Inactive,Website,12/3/2024,"Dormant,HighValue,Regular",Router
+U147,heather14@yahoo.com,Alexander,Anaberg,Puerto Rico,8/28/2025,8/11/2024,5,216.57,en,Cancelled,Referral,5/1/2024,Inactive,Router
+U148,vincentellis@hotmail.com,Susan,Garnertown,Guatemala,6/21/2025,8/27/2024,36,467.74,de,Cancelled,Website,3/31/2024,Dormant,Mouse Pad
+U149,robertberry@yahoo.com,Eric,Lake Dillon,Mauritius,4/17/2025,2/11/2025,45,484.99,en,Cancelled,Referral,11/28/2024,"Inactive,DiscountLover",USB Cable
+U150,oreese@hotmail.com,Ellen,Catherinebury,Nepal,2/4/2025,11/1/2024,98,491.15,hi,Active,Referral,10/11/2024,"Regular,DiscountLover",Tablet
+U151,dwatts@gmail.com,Allison,Phillipshire,Nepal,7/16/2025,5/27/2025,62,187.56,es,Inactive,Website,10/10/2024,DiscountLover,Webcam
+U152,dphillips@hotmail.com,Jocelyn,East Kimberlyside,Burkina Faso,9/26/2025,11/10/2024,31,433.01,hi,Active,App,2/21/2024,"Inactive,DiscountLover,HighValue",Microphone
+U153,cpierce@gmail.com,Jerry,East Kayla,Austria,8/2/2025,9/18/2024,66,126.27,fr,Active,Referral,7/25/2024,"DiscountLover,HighValue",Mouse Pad
+U154,fjimenez@hotmail.com,Nicholas,Chavezmouth,Belgium,6/9/2025,10/13/2024,24,227.61,hi,Active,App,8/9/2024,"Regular,HighValue,Inactive",Smartphone Case
+U155,tammycurry@yahoo.com,Kimberly,Wilkinschester,Tajikistan,4/7/2025,7/10/2024,53,363.21,es,Active,Referral,2/3/2024,HighValue,Router
+U156,sara99@yahoo.com,Brandy,Lake Kelly,Congo,6/9/2025,10/10/2024,45,93.73,en,Cancelled,Referral,8/18/2024,NewUser,Graphics Card
+U157,randy99@gmail.com,Julie,Hendrickston,Oman,9/27/2025,8/14/2025,31,352.01,hi,Active,Social,3/11/2024,"HighValue,DiscountLover,NewUser",Power Bank
+U158,ashleyprice@hotmail.com,Lori,West Robertfort,Turkey,4/10/2025,3/15/2025,22,113.04,hi,Inactive,Website,10/12/2024,"Dormant,Inactive,DiscountLover",Wireless Headphones
+U159,jamiejohnson@yahoo.com,Sandra,West Steventon,Bosnia and Herzegovina,1/2/2025,12/21/2024,26,182.88,es,Cancelled,Referral,7/9/2024,"NewUser,Regular",RAM Module
+U160,charlesaustin@yahoo.com,Peter,North Patrickland,Japan,1/10/2025,12/6/2024,89,383.35,de,Inactive,App,1/19/2024,Inactive,Motherboard
+U161,oruiz@gmail.com,Kyle,Kristinamouth,Korea,10/22/2025,1/30/2025,32,111.48,en,Active,Website,8/13/2024,"Dormant,Regular,Inactive",Microphone
+U162,christinekelley@yahoo.com,John,Bradleymouth,Mayotte,9/20/2025,2/25/2025,47,298.77,en,Active,App,5/4/2024,"Dormant,DiscountLover",Laptop Stand
+U163,paigeberger@hotmail.com,Mckenzie,Petershire,Kiribati,8/2/2025,2/17/2025,41,414.21,hi,Cancelled,App,10/3/2024,"DiscountLover,HighValue,NewUser",Keyboard
+U164,smithann@yahoo.com,Sherry,Garrettfurt,Iraq,1/11/2025,8/8/2024,98,165.29,de,Cancelled,Referral,4/13/2024,"Inactive,Regular,Dormant",Microphone
+U165,ibarrett@gmail.com,Daniel,Hansonmouth,Malawi,10/5/2025,8/28/2025,23,460.96,en,Inactive,Social,10/21/2024,"Regular,NewUser,Dormant",Graphics Card
+U166,thomasjessica@yahoo.com,Jerry,Mccoyland,Poland,10/15/2025,3/24/2024,6,275.68,de,Inactive,App,1/29/2024,"Regular,NewUser",Gaming Mouse
+U167,lisa90@yahoo.com,Steven,Davidview,Falkland Islands (Malvinas),1/25/2025,11/11/2024,44,137.42,fr,Cancelled,Social,2/16/2024,"HighValue,NewUser,Regular",Smartphone Case
+U168,donnabarber@gmail.com,Brian,North Garyfurt,Lebanon,4/22/2025,2/6/2025,7,365.89,es,Cancelled,Website,9/25/2024,"Dormant,NewUser,Inactive",Motherboard
+U169,matthew41@yahoo.com,Travis,New Matthew,Portugal,9/7/2025,5/11/2025,15,72.85,en,Inactive,Referral,5/22/2024,"NewUser,Regular,Dormant",Microphone
+U170,nicholasgallagher@hotmail.com,Alexandra,Kennethland,Northern Mariana Islands,10/17/2025,7/17/2025,86,62.43,de,Active,Referral,12/19/2024,Dormant,Smartphone Case
+U171,christinarodriguez@yahoo.com,Donald,Kimberlytown,Ukraine,1/24/2025,8/26/2024,97,92.29,en,Inactive,Social,2/7/2024,"DiscountLover,Dormant,Inactive",Bluetooth Speaker
+U172,mathew46@gmail.com,Martin,Christophermouth,Senegal,1/30/2025,1/8/2025,86,352.41,es,Cancelled,Referral,12/15/2024,Inactive,Microphone
+U173,ibrown@hotmail.com,Christopher,North Matthewmouth,Solomon Islands,9/27/2025,1/27/2025,50,259.52,en,Active,Website,7/13/2024,Inactive,External Hard Drive
+U174,bryantgeorge@hotmail.com,Christine,North Linda,Japan,2/6/2025,12/25/2024,62,491.83,hi,Active,Referral,10/25/2024,"NewUser,Regular,Dormant",Webcam
+U175,sarawilliams@gmail.com,William,Millertown,Christmas Island,5/2/2025,9/27/2024,21,315.87,en,Active,Website,8/18/2024,"NewUser,DiscountLover,Dormant",Router
+U176,davidmoreno@gmail.com,Linda,Townsendborough,Falkland Islands (Malvinas),11/15/2025,5/16/2025,85,162.61,en,Active,Website,11/10/2024,"Dormant,NewUser,Inactive",Smartwatch
+U177,kristenwashington@gmail.com,Rebecca,Gonzalezmouth,Denmark,5/24/2025,11/26/2024,41,420.17,en,Active,Social,3/26/2024,NewUser,Keyboard
+U178,ramirezdaniel@yahoo.com,Annette,Port Laura,Zambia,4/21/2025,3/4/2025,53,291.69,de,Active,Referral,3/3/2024,"Dormant,NewUser,DiscountLover",Graphics Card
+U179,robinvillanueva@yahoo.com,Kristen,South Amandafort,Sudan,6/2/2025,2/5/2025,100,285.01,de,Inactive,Social,1/15/2024,"NewUser,Inactive,HighValue",Bluetooth Speaker
+U180,daltonchad@hotmail.com,Cynthia,Port Gail,Niger,5/18/2025,5/23/2024,52,172.19,de,Inactive,App,1/12/2024,"Dormant,NewUser,Inactive",Microphone
+U181,karenhodges@yahoo.com,Anthony,West Michaelfort,Macao,8/8/2025,8/20/2024,4,255.77,fr,Cancelled,Referral,4/7/2024,"Dormant,Regular,NewUser",Microphone
+U182,robert04@gmail.com,Kim,Robertmouth,Palau,3/17/2025,3/10/2025,5,73.26,en,Active,Referral,11/14/2024,"HighValue,Dormant",RAM Module
+U183,evanwilson@yahoo.com,Maxwell,Lake Loganstad,Cameroon,4/30/2025,8/14/2024,93,293.29,hi,Inactive,App,6/9/2024,"HighValue,DiscountLover",Webcam
+U184,hmorgan@hotmail.com,William,South Christinabury,Kiribati,8/7/2025,3/21/2024,54,112.26,es,Active,Referral,1/15/2024,"Inactive,Regular",Tablet
+U185,paul04@yahoo.com,Anthony,Figueroachester,Spain,10/10/2025,1/16/2025,15,489.13,hi,Inactive,Website,12/22/2024,"NewUser,HighValue,Inactive",Motherboard
+U186,dthompson@hotmail.com,Robert,Angelaton,Swaziland,3/6/2025,2/17/2025,29,68.48,fr,Inactive,Referral,11/29/2024,"Regular,Inactive,DiscountLover",Power Bank
+U187,bianca96@yahoo.com,Eric,Port Jordanshire,Azerbaijan,8/13/2025,8/10/2024,62,245.08,es,Cancelled,App,6/22/2024,Inactive,Graphics Card
+U188,cody95@gmail.com,Sherry,Samanthaburgh,Bosnia and Herzegovina,5/1/2025,11/29/2024,57,85.31,de,Active,App,7/8/2024,"Dormant,NewUser,Regular",USB Cable
+U189,walkermelissa@gmail.com,Connie,Vazquezville,Belarus,3/9/2025,3/2/2025,100,132.95,fr,Inactive,App,4/22/2024,NewUser,Gaming Mouse
+U190,stacy55@gmail.com,Nicole,North Loritown,Marshall Islands,7/17/2025,2/28/2025,61,426.19,fr,Active,Referral,10/11/2024,"Regular,DiscountLover",Microphone
+U191,stonetyler@yahoo.com,Tracey,South Justinport,Poland,1/14/2025,9/17/2024,8,359.82,de,Inactive,Social,7/22/2024,HighValue,USB Cable
+U192,wilsonralph@hotmail.com,Jason,West Theresamouth,Cook Islands,10/26/2025,10/12/2025,0,127.98,hi,Active,Website,2/7/2024,"Regular,NewUser",SSD Drive
+U193,greertyrone@gmail.com,Ryan,Port Charleshaven,Seychelles,8/8/2025,7/26/2024,0,249.06,hi,Cancelled,Referral,5/19/2024,Dormant,Mouse Pad
+U194,travistaylor@hotmail.com,Dakota,Alvarezburgh,Madagascar,7/3/2025,2/14/2025,95,297.15,en,Cancelled,Website,10/5/2024,NewUser,Router
+U195,jimmycollins@gmail.com,Kathleen,New Markmouth,Palestinian Territory,4/9/2025,6/20/2024,47,132.29,fr,Cancelled,Social,1/24/2024,"Dormant,NewUser,HighValue",Router
+U196,pittmanamanda@yahoo.com,Steven,Lake Meganville,Nauru,7/5/2025,4/9/2025,0,479.69,de,Inactive,Social,4/18/2024,NewUser,Router
+U197,vlewis@yahoo.com,Keith,Michaelton,Mali,9/19/2025,7/22/2025,63,299.46,fr,Inactive,Social,8/20/2024,"Regular,HighValue,DiscountLover",Smartphone Case
+U198,sanchezmargaret@yahoo.com,Brittany,East Joseph,Antarctica (the territory South of 60 deg S),5/17/2025,5/3/2025,21,378.52,en,Active,Social,12/27/2024,"HighValue,Inactive,DiscountLover",Router
+U199,boydmaria@hotmail.com,Donald,Markshire,Saint Pierre and Miquelon,3/18/2025,12/2/2024,66,161.48,de,Active,Website,11/18/2024,NewUser,Laptop Stand
+U200,amy73@yahoo.com,Patrick,Andrewton,Tajikistan,4/28/2025,3/18/2025,15,121.39,en,Cancelled,App,12/7/2024,"Regular,Dormant,HighValue",Graphics Card

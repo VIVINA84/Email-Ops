@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailOps - Campaigns</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .agent-result {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            border-left: 4px solid #007bff;
+        }
+        .agent-result.strategy { border-left-color: #28a745; }
+        .agent-result.segmentation { border-left-color: #17a2b8; }
+        .agent-result.personalization { border-left-color: #ffc107; }
+        .agent-result.ab-test { border-left-color: #dc3545; }
+        .agent-result.compliance { border-left-color: #6f42c1; }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+        .email-preview {
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .user-sample {
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-envelope me-2"></i>EmailOps
+            </a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="/">Dashboard</a>
+                <a class="nav-link active" href="/campaigns">Campaigns</a>
+                <a class="nav-link" href="/analytics">Analytics</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        <div class="row">
+            <div class="col-lg-8">
+                <h2 class="mb-4">
+                    <i class="fas fa-plus-circle me-2"></i>Create New Campaign
+                </h2>
+
+                <div class="card">
+                    <div class="card-body">
+                        <form id="campaignForm">
+                            <div class="mb-3">
+                                <label for="campaignBrief" class="form-label">
+                                    <i class="fas fa-bullhorn me-2"></i>Campaign Brief
+                                </label>
+                                <textarea
+                                    class="form-control"
+                                    id="campaignBrief"
+                                    rows="4"
+                                    placeholder="Describe your campaign goals, target audience, and key messaging..."
+                                    required
+                                ></textarea>
+                                <div class="form-text">
+                                    Example: "Promote our new SaaS product to tech-savvy professionals aged 25-45 with focus on productivity features"
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg" id="runCampaignBtn">
+                                <i class="fas fa-play me-2"></i>Run Campaign Pipeline
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="loading mt-4" id="loadingSection">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="sr-only">Loading...</span>
+                    </div>
+                    <h4 class="mt-3">Running AI Agents...</h4>
+                    <p class="text-muted">This may take a few minutes as our AI agents analyze and create your campaign.</p>
+                </div>
+
+                <div id="resultsSection" style="display: none;">
+                    <h3 class="mt-5 mb-4">
+                        <i class="fas fa-chart-line me-2"></i>Campaign Results
+                    </h3>
+
+                    <!-- Strategy Agent Results -->
+                    <div class="agent-result strategy" id="strategyResult" style="display: none;">
+                        <h5><i class="fas fa-brain me-2"></i>Strategy Agent</h5>
+                        <div id="strategyContent"></div>
+                    </div>
+
+                    <!-- Segmentation Agent Results -->
+                    <div class="agent-result segmentation" id="segmentationResult" style="display: none;">
+                        <h5><i class="fas fa-users me-2"></i>Segmentation Agent</h5>
+                        <div id="segmentationContent"></div>
+                    </div>
+
+                    <!-- Personalization Agent Results -->
+                    <div class="agent-result personalization" id="personalizationResult" style="display: none;">
+                        <h5><i class="fas fa-magic me-2"></i>Personalization Agent</h5>
+                        <div id="personalizationContent"></div>
+                    </div>
+
+                    <!-- A/B Testing Agent Results -->
+                    <div class="agent-result ab-test" id="abTestResult" style="display: none;">
+                        <h5><i class="fas fa-flask me-2"></i>A/B Testing Agent</h5>
+                        <div id="abTestContent"></div>
+                    </div>
+
+                    <!-- Compliance Agent Results -->
+                    <div class="agent-result compliance" id="complianceResult" style="display: none;">
+                        <h5><i class="fas fa-shield-alt me-2"></i>Compliance & Deliverability</h5>
+                        <div id="complianceContent"></div>
+                    </div>
+
+                    <!-- Email Sending Status -->
+                    <div class="card mt-4" id="emailSendingCard" style="display: none;">
+                        <div class="card-header">
+                            <h5 class="mb-0"><i class="fas fa-check-circle me-2"></i>Campaign Ready for Sending</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="alert alert-success">
+                                <i class="fas fa-envelope-open-text me-2"></i>
+                                <strong>Success!</strong> Campaign prepared for email sending via SendGrid.
+                                Ready for production deployment.
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="card bg-light">
+                                        <div class="card-body text-center">
+                                            <i class="fas fa-check-circle fa-2x text-success mb-2"></i>
+                                            <h6>Campaign Prepared</h6>
+                                            <p class="text-muted mb-0">Ready for SendGrid deployment</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card bg-primary text-white">
+                                        <div class="card-body text-center">
+                                            <i class="fab fa-sendgrid fa-2x mb-2"></i>
+                                            <h6>Production Ready</h6>
+                                            <p class="mb-1">For production sending:</p>
+                                            <code class="small">python agents/orchestrator_agent.py</code>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-info-circle me-2"></i>How It Works</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <strong>1. Strategy Agent</strong>
+                            <p class="small text-muted">Analyzes your brief and creates campaign strategy</p>
+                        </div>
+                        <div class="mb-3">
+                            <strong>2. Segmentation Agent</strong>
+                            <p class="small text-muted">Identifies target audience from your data</p>
+                        </div>
+                        <div class="mb-3">
+                            <strong>3. Personalization Agent</strong>
+                            <p class="small text-muted">Creates personalized email variations</p>
+                        </div>
+                        <div class="mb-3">
+                            <strong>4. A/B Testing Agent</strong>
+                            <p class="small text-muted">Selects winning email version</p>
+                        </div>
+                        <div class="mb-3">
+                            <strong>5. Compliance Check</strong>
+                            <p class="small text-muted">Validates deliverability and compliance</p>
+                        </div>
+                        <div class="mb-3">
+                            <strong>6. Send Emails</strong>
+                            <p class="small text-muted">Send via SendGrid production</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mt-3">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-lightbulb me-2"></i>Tips</h5>
+                    </div>
+                    <div class="card-body">
+                        <ul class="small mb-0">
+                            <li>Be specific about your target audience</li>
+                            <li>Include your unique value proposition</li>
+                            <li>Mention desired call-to-action</li>
+                            <li>Use SendGrid for reliable email delivery</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        let campaignData = null;
+
+        document.getElementById('campaignForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const campaignBrief = document.getElementById('campaignBrief').value.trim();
+            if (!campaignBrief) return;
+
+            // Show loading
+            document.getElementById('loadingSection').style.display = 'block';
+            document.getElementById('runCampaignBtn').disabled = true;
+            document.getElementById('resultsSection').style.display = 'none';
+
+            try {
+                const response = await fetch('/run_campaign', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: new URLSearchParams({
+                        'campaign_brief': campaignBrief
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    campaignData = result.campaign_data;
+                    displayResults(result.campaign_data);
+                } else {
+                    alert('Error: ' + result.error);
+                }
+            } catch (error) {
+                alert('Error running campaign: ' + error.message);
+            } finally {
+                document.getElementById('loadingSection').style.display = 'none';
+                document.getElementById('runCampaignBtn').disabled = false;
+            }
+        });
+
+        function displayResults(data) {
+            document.getElementById('resultsSection').style.display = 'block';
+
+            // Strategy Results
+            if (data.strategy) {
+                document.getElementById('strategyResult').style.display = 'block';
+                document.getElementById('strategyContent').innerHTML = `
+                    <div class="row">
+                        <div class="col-md-6">
+                            <strong>Campaign Type:</strong> ${data.strategy.campaign_type || 'N/A'}<br>
+                            <strong>Timing:</strong> ${data.strategy.timing || 'N/A'}<br>
+                            <strong>Call-to-Action:</strong> ${data.strategy.cta || 'N/A'}
+                        </div>
+                        <div class="col-md-6">
+                            <strong>Key Messages:</strong><br>
+                            <small>${data.strategy.key_messages || 'N/A'}</small>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Segmentation Results
+            if (data.audience_size) {
+                document.getElementById('segmentationResult').style.display = 'block';
+                document.getElementById('segmentationContent').innerHTML = `
+                    <strong>Target Audience Size:</strong> ${data.audience_size} users<br>
+                    <strong>Sample Users:</strong>
+                    <div class="mt-2">
+                        ${data.audience.slice(0, 3).map(user => `
+                            <div class="user-sample">
+                                <strong>${user.name || 'N/A'}</strong> (${user.email || 'N/A'})<br>
+                                <small>Segment: ${user.segment || 'N/A'}</small>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+            }
+
+            // Personalization Results
+            if (data.email_versions) {
+                document.getElementById('personalizationResult').style.display = 'block';
+                const versions = data.email_versions;
+                document.getElementById('personalizationContent').innerHTML = `
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6>Version A</h6>
+                            <div class="email-preview">
+                                <strong>Subject:</strong> ${versions.version_a?.subject || 'N/A'}<br>
+                                <strong>Approach:</strong> ${versions.version_a?.approach || 'N/A'}
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Version B</h6>
+                            <div class="email-preview">
+                                <strong>Subject:</strong> ${versions.version_b?.subject || 'N/A'}<br>
+                                <strong>Approach:</strong> ${versions.version_b?.approach || 'N/A'}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // A/B Testing Results
+            if (data.email_versions && data.email_versions.winner) {
+                document.getElementById('abTestResult').style.display = 'block';
+                document.getElementById('abTestContent').innerHTML = `
+                    <div class="alert alert-success">
+                        <strong>Winner: Version ${data.email_versions.winner.toUpperCase()}</strong><br>
+                        <small>Confidence: ${data.email_versions.analysis?.confidence || 'N/A'}</small>
+                    </div>
+                    <strong>Analysis:</strong> ${data.email_versions.analysis?.summary || 'N/A'}
+                `;
+            }
+
+            // Compliance Results
+            if (data.compliance_report) {
+                document.getElementById('complianceResult').style.display = 'block';
+                const compliance = data.compliance_report;
+                document.getElementById('complianceContent').innerHTML = `
+                    <div class="row">
+                        <div class="col-md-6">
+                            <strong>Compliant:</strong>
+                            <span class="badge bg-${compliance.compliant ? 'success' : 'danger'}">
+                                ${compliance.compliant ? 'Yes' : 'No'}
+                            </span><br>
+                            <strong>Spam Score:</strong> ${compliance.spam_score || 'N/A'}
+                        </div>
+                        <div class="col-md-6">
+                            <strong>Issues:</strong><br>
+                            <small>${compliance.issues?.join(', ') || 'None'}</small>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Show email sending options
+            document.getElementById('emailSendingCard').style.display = 'block';
+        }
+
+        async function sendEmails(method) {
+            try {
+                const response = await fetch('/send_emails', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: new URLSearchParams({
+                        'method': method
+                    })
+                });
+
+                const result = await response.json();
+
+                if (result.success) {
+                    alert(`Emails sent successfully!\n\n${JSON.stringify(result.result, null, 2)}`);
+                } else {
+                    alert('Error: ' + result.error);
+                }
+            } catch (error) {
+                alert('Error sending emails: ' + error.message);
+            }
+        }
+
+        function skipSending() {
+            alert('Email sending skipped. Campaign report generated.');
+        }
+    </script>
+</body>
+</html>
